@@ -2,17 +2,15 @@
 
 Judgments of the Eastern Caribbean Supreme Court in and for the Territory of the Virgin Islands (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council on appeal, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/territory-of-the-virgin-islands/) and, for Privy Council judgments the ECSC site does not carry, as the Judicial Committee publishes them on [jcpc.uk](https://jcpc.uk/): one file and one commit per decision, dated noon America/Tortola on the day of judgment the court records.
 
-**What is in it now:** 1291 decisions (857 High Court, 395 Court of Appeal, 39 Privy Council), 1992 to 2026, under `high-court/`, `court-of-appeal/`, `privy-council/`, by year. The ECSC site lists 1437 Virgin Islands entries; the rest are listed below. jcpc.uk lists 59 appeals from the Virgin Islands since 2009: 30 are added from it (the text layer of the judgment PDF, `Source:` the case page), 11 were already here from the ECSC site, and the rest are pending, protected or share one judgment with another appeal.
+**What is in it now:** 1293 decisions (859 High Court, 395 Court of Appeal, 39 Privy Council), 1992 to 2026, under `high-court/`, `court-of-appeal/`, `privy-council/`, by year. The ECSC site lists 1437 Virgin Islands entries; the rest are listed below. jcpc.uk lists 59 appeals from the Virgin Islands since 2009: 30 are added from it (the text layer of the judgment PDF, `Source:` the case page), 11 were already here from the ECSC site, and the rest are pending, protected or share one judgment with another appeal.
 
-The text is the court site's own text of each judgment, as its WordPress API serves it, or, where the site serves no text, the text layer of the linked PDF; 15 judgments whose PDF is page scans with no text layer are read by OCR (Tesseract, locally) and say so in their header and commit (`Text-source: text by OCR ...`); their text is checked against the vocabulary of the court's typed judgments and the year of judgment, and goes through the same protection, but is not proof-read; otherwise nothing is checked against the PDF. Each commit carries `Court:`, `Decided:`, `In-force:`, `Text-source:`, `Source:` and `Source-pdf:` trailers, and `Case-number:` where the site records one.
+The text is the court site's own text of each judgment, as its WordPress API serves it, or, where the site serves no text, the text layer of the linked PDF; 17 judgments whose PDF is page scans with no text layer are read by OCR (Tesseract, locally) and say so in their header and commit (`Text-source: text by OCR ...`); their text is checked against the vocabulary of the court's typed judgments and the year of judgment, and goes through the same protection, but is not proof-read; otherwise nothing is checked against the PDF. Each commit carries `Court:`, `Decided:`, `In-force:`, `Text-source:`, `Source:` and `Source-pdf:` trailers, and `Case-number:` where the site records one.
 
 ## Left out
 
-163 protected matters are not taken: children, adoption, family and matrimonial disputes (including parties who share a surname), sexual offences and anonymised parties, judged from the title, the case number and the first page. They are not listed here.
+164 protected matters are not taken: children, adoption, family and matrimonial disputes (including parties who share a surname), sexual offences and anonymised parties, judged from the title, the case number and the first page. They are not listed here.
 
 - Sphereinvest Global High Yield Fund Ltd et al v Eximtech Investments Ltd et al (https://judgments.eccourts.org/sphereinvest-global-high-yield-fund-ltd-et-al-v-eximtech-investments-ltd-et-al/): no day of judgment recorded
-- The Queen v Rodney Simmonds Jr et al (https://judgments.eccourts.org/the-queen-v-rodney-simmonds-jr-et-al/): the PDF is page scans with no text layer (not OCRed)
-- Vendort Traders Inc v Evrostroy Grupp LLC (https://judgments.eccourts.org/vendort-traders-inc-v-evrostroy-grupp-llc/): the PDF is page scans with no text layer (not OCRed)
 - January 28th – 30th, 2008 (https://judgments.eccourts.org/january-28-30-2008/): not a judgment category (digest or other)
 - June 2nd – 4th, 2008 (https://judgments.eccourts.org/june-2-4-2008/): not a judgment category (digest or other)
 - September 22nd – 25th, 2008 (https://judgments.eccourts.org/september-22-25-2008/): not a judgment category (digest or other)
@@ -21,7 +19,6 @@ The text is the court site's own text of each judgment, as its WordPress API ser
 - Transworld Metals SA (Bahamas) et al v Bluzwed Metals Ltd (BVI) et al (https://judgments.eccourts.org/transworld-metals-sa-bahamas-et-al-v-bluzwed-metals-ltd-bvi-et-al/): no day of judgment recorded
 - Fortune Bright Global Limited v Central Shipping Co Limited (https://judgments.eccourts.org/fortune-bright-global-limited-v-central-shipping-co-limited/): no day of judgment recorded
 - John Shrimpton et al v Dominic Scriven et al (https://judgments.eccourts.org/john-shrimpton-et-al-v-dominic-scriven-et-al/): no day of judgment recorded
-- Zephaniah Donovan v Ivan Dartly Stevens (https://judgments.eccourts.org/zephaniah-donovan-v-ivan-dartly-stevens/): the PDF is page scans with no text layer (not OCRed)
 - Happy Lion Ventures Limited et al v RZ3262019 Limited (https://judgments.eccourts.org/happy-lion-ventures-limited-et-al-v-rz3262019-limited/): no day of judgment recorded
 
 ## Sources
